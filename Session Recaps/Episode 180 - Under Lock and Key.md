@@ -8,7 +8,7 @@ recap_number: 180
 >[!column|2 no-title]
 >>[!infobox]
 > > ## NPC's Mentioned
-> > - 
+> > - [[Bertram Graywater]]
 > > ## Organizations Mentioned
 > > - 
 > 
@@ -160,7 +160,7 @@ What we know...
 	- Hollia starts talking to try to bide time (Nectis interrupts)
 	- Michael mentions that they key probably has fecal matter from his butt (Sabaal looks disgusted by this)
 	- Hollia tells Nectis about what happened with the key. Nectis is troubled that there is a dispute on who owns the key
-	- Nectis seems surprised that Sabaal went against Greywater (Sterling Company owner) and says he wouldn't have gone against Greywater himself
+	- Nectis seems surprised that Sabaal went against Graywater (Sterling Company owner) and says he wouldn't have gone against Graywater himself
 	- Nectis communicates with Michael in his mind and says he doesn't quite like Sabaal. Previously Sabaal tried to make a deal with him in the past but never had anything worthwhile. He also mentions how he normally doesn't work with Reigar because they tend to have violent streaks. They go back and forth about who the rightful key owner is (not Bertrum, nor Nectis but Nectis has the other fragments)
 		- It's an ancient key from Muraganda (the next sphere)
 		- Michael mentions that if Sabaal was dead, Nectis wouldn't need to pay anyone for the key. Or he could trade it with Sterling Company

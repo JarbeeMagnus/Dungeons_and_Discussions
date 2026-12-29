@@ -9,6 +9,7 @@ recap_number: 181
 >>[!infobox]
 > > ## NPC's Mentioned
 > > - Elven woman = Kishara
+> > - [[Bertram Graywater]]
 > > ## Organizations Mentioned
 > > - 
 > 
@@ -54,6 +55,7 @@ Quick summary of what happened
 	- Michael says he is motivated by knowledge, power, and friendship (in that order). Michael also shows Nectis his Tony Robinson book and gives it to him. Nectis shows Michael a "Wildspace Orrery"
 	- Hollia says that wines and words and "Maras" motivate her. Elven lady brings back two items (wands) - one is a normal looking quill that can write in the sky & comprehend languages/illusory script. The other quill is a feather. When asked what she might be interested in, Hollia whispers something that we can't hear. He procures a box and Hollia gets really excited about it (and she won't tell us what it is)
 	- He doesn't have any weapons, but he has a "Horn of Valor"
+	- Nectis also mentions that we could use a "Crystal Ball Telepathy" to communicate between ships in space, but he doesn't have any in stock
 - Nectis has heard of Torril, but not of Ravnica or "Angeldust"
 - Orevana asks about sex toys; he doesn't have any but he does have a sextant (which we're looking for!!)
 - We negotiate for items: Orrery, fishsuits, gadabouts, shield, 3 cleaning cubes (for free), compass, coronet, tirelessness potion, sextant, horn, mystery ring

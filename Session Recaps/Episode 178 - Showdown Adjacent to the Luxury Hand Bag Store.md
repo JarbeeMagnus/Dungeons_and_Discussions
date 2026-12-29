@@ -18,7 +18,7 @@ recap_number: 178
 > > - Nectis
 > > - [[Jilly Everproud|Jilly]]
 > > - [[Kiro Goldengleam|Kiro]]
-> > - Bertrum Graywater
+> > - [[Bertram Graywater]]
 > > ## Organizations Mentioned
 > > - [[Ru Crew]]
 > > - [[Sterling Company]]
@@ -66,7 +66,7 @@ The next morning, both Orevana and Michael use their sending stones to Hollia an
 		- Aminatu + Key -> Skyfish + Nectis
 	- Peri tries changing what the words say, but they immediately go back to their original words after he tries - **CUT**
 - Michael's projection spins around in the hallway he was wandering in to see Sabaal
-	- He asks Sabaal if he knows who runs the casino. Michael wants to know how the high-roller table was able to get around his portent. This has never happened before, so he's feeling uneasy. Sabaal confirms that Bertrum Graywater (the head of The Sterling Company) owns the hotel/casino
+	- He asks Sabaal if he knows who runs the casino. Michael wants to know how the high-roller table was able to get around his portent. This has never happened before, so he's feeling uneasy. Sabaal confirms that Bertram Graywater (the head of The Sterling Company) owns the hotel/casino
 	- Sabaal asks about the key and what we want in return for giving it to him. Michael mentions that we would probably want 50,000 gold and Sabaal immediately accepts the offer
 	- Michael, immediately suspicious, asks about "Nectis" and Sabaal freezes for a moment before he swings his trident at Michael. Exasperated, he then says he would give us 100,000 gold for the key. Michael says he needs to check with the team
 	- Sabaal responds to this by casting Chromatic Ray on the him, which dispels the projection - **CUT**

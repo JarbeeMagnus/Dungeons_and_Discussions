@@ -9,7 +9,7 @@ recap_number: 179
 >>[!infobox]
 > > ## NPC's Mentioned
 > > - [[Trystimar Hawkins|Tryst]] (*mentioned*)
-> > - Bertram Graywater (*mentioned*)
+> > - [[Bertram Graywater]] (*mentioned*)
 > > - Caldryt, Dragonborn librarian
 > > - Tula, snakefolk librarian
 > > - [[Nectis]] (*mentioned*)
